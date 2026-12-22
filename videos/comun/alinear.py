@@ -1,7 +1,7 @@
-# python3 alinear.py voz.mp3 voz.wav [--probar]: detecta cuándo empieza cada frase en una narración ya grabada
+# PROYECTO=videos/hilos python3 comun/alinear.py voz.mp3 voz.wav [--probar]: detecta cuándo empieza cada frase en una narración ya grabada
 # y actualiza guion.json. Requiere: pip install faster-whisper
 import json,sys,os,re,subprocess,unicodedata,wave,difflib,numpy as np
-d=os.path.dirname(os.path.abspath(__file__));SR=44100;INI=.5
+d=os.environ.get('PROYECTO') or sys.exit('Indica la carpeta: PROYECTO=videos/hilos');SR=44100;INI=.5
 # segundos de aire que se añaden antes de cada frase (solo si ahí hay un silencio real)
 AIRE={'mueves':.55,'cansas':.55,'cortas':.3,'aplaude':.7,'subes':.2,'escalon':.3,'otro':.4,'corriendo':.6,'cuentan':.2,'disciplina':.55,'atras':.6,'abajo':.2,'sigues':.45}
 def leer(r):return np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',sys.argv[1],'-ac','1','-ar',str(r),'-f','f32le','-']),'<f4').copy()

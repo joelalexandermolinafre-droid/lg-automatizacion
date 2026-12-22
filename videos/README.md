@@ -1,0 +1,16 @@
+# Videos animados estilo títere
+
+- `comun/`: lo que comparten todos los videos. `personaje.js` (personaje, luces, etiquetas), `render.mjs`, `sintesis.py` (instrumentos y efectos), `alinear.py`, `mezclar.sh`.
+- `hilos/`, `un-dia-mas/`: un video por carpeta, con `guion.json` (frases y segundo en que empieza cada una), `motor.js` (escenas y cámara) y `sonido.py` (música y efectos). La animación y el sonido siguen los tiempos del guion.
+
+Desde esta carpeta:
+
+1. `node comun/render.mjs un-dia-mas foto 1 5 12` saca fotogramas de prueba.
+2. `python3 un-dia-mas/sonido.py ambiente.wav` crea la música y los efectos.
+3. `node comun/render.mjs un-dia-mas video` crea el video sin sonido (en `un-dia-mas/salida/` o en la carpeta de `SALIDA`).
+4. `comun/mezclar.sh video.mp4 voz.wav ambiente.wav final.mp4` une todo.
+
+La voz de "Un día más" (Alexander 1) va entera, sin cortes ni pausas añadidas; solo empieza en el segundo 0,6 (`inicio_voz`).
+Para "Hilos": `PROYECTO=videos/hilos python3 comun/alinear.py voz.mp3 voz.wav`, o `hilos/voz.py` como voz alternativa.
+
+Necesita Node con Playwright, FFmpeg y Python con NumPy.
