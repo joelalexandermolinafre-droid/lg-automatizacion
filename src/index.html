@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2a2fd0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%232a2fd0%22/%3E%3Crect%20x%3D%2218%22%20y%3D%228%22%20width%3D%2228%22%20height%3D%2248%22%20rx%3D%226%22%20fill%3D%22%23ffcf1f%22/%3E%3Cpath%20d%3D%22M27%2023v18l14-9z%22%20fill%3D%22%2314163a%22/%3E%3C/svg%3E">
+<meta name="description" content="Crea videos verticales con voz, cortes, reversa y subtítulos desde tu celular.">
+<title>LG Automatización</title>
+<style>
+@font-face{font-family:Baloo;src:url(../lib/baloo.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12142b);--ink:light-dark(#14163a,#f5f4ff);--mut:light-dark(#4c5070,#b9bddb);--line:light-dark(#14163a,#5b61a0);--soft:light-dark(#fff,#242850);--link:light-dark(#2233d6,#a9b4ff);--hot:#ffcf1f;--bad:light-dark(#a80f2a,#ff9aa6);--sky:light-dark(#d5f3ff,#10324a);--sun:light-dark(#fff0b8,#3b3010);--rose:light-dark(#ffdcd2,#46201f);--mint:light-dark(#d3f7dc,#12392a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Roboto,sans-serif;overflow-x:clip}
+h1,h2,.main{font-family:Baloo,system-ui,sans-serif;font-weight:800}
+header{background:#2a2fd0;color:#fff;overflow:hidden}
+header .top{max-width:680px;margin:auto;padding:22px 16px 0;text-align:center}
+h1{font-size:clamp(35px,10.5vw,54px);line-height:1;margin:0 0 8px}
+header p{margin:0 auto;max-width:30em}
+#art{display:block;width:100%;max-width:760px;margin:auto}
+.plan{background:#14163a;padding:14px 16px}.plan>div{max-width:648px;margin:auto}
+section{padding:30px 16px 34px}section>div{max-width:648px;margin:auto}
+#sV{background:var(--sky)}#sG{background:var(--sun)}#sE{background:var(--rose)}#out{background:var(--mint)}
+.hd{display:flex;align-items:center;gap:14px;margin-bottom:14px}.hd svg{width:76px;height:76px;flex:none}
+h2{font-size:30px;margin:0;line-height:1.05}
+label{display:block;font-weight:600;margin:14px 0 6px}
+small,.mut{color:var(--mut);font-size:14px;font-weight:400}
+input,select,textarea,button{font:inherit;color:inherit}
+input:not([type=checkbox]):not([type=file]):not([type=range]),select,textarea{width:100%;min-height:50px;padding:10px 12px;border:2px solid var(--line);border-radius:14px;background:var(--soft)}
+textarea{min-height:170px;resize:vertical}
+input[type=range]{width:100%;margin:0;height:44px;accent-color:var(--link)}
+input[type=checkbox]{width:26px;height:26px;margin:0;accent-color:var(--link);flex:none}
+.chk{display:flex;gap:12px;align-items:center;min-height:44px;margin:10px 0 0}
+button,.btn{display:flex;align-items:center;justify-content:center;min-height:50px;padding:10px 16px;border:2px solid var(--line);border-radius:14px;background:var(--soft);font-weight:700;cursor:pointer;text-decoration:none;color:var(--ink)}
+.main{width:100%;background:var(--hot);color:#14163a;border-color:#14163a;font-size:24px;line-height:1.1;min-height:66px;box-shadow:0 5px 0 #14163a}
+.main:active{transform:translateY(4px);box-shadow:0 1px 0 #14163a}
+button:disabled{opacity:.5}
+:focus-visible,.pick:focus-within{outline:3px solid var(--link);outline-offset:3px}
+.pick{position:relative;flex-direction:column;gap:4px;padding:18px;border-style:dashed;border-radius:20px;text-align:center}
+.pick svg{width:132px;height:92px}.pick span{font:800 23px/1.1 Baloo,system-ui}.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end}
+#clips{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+#clips li{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;padding:8px;background:var(--soft);border-radius:14px}
+#clips canvas{width:48px;height:72px;border-radius:8px;display:block}
+#clips b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#clips span{display:flex;gap:4px}#clips button{width:44px;min-height:44px;padding:0;font-weight:400}
+#strip{display:flex;gap:3px;height:46px}
+#strip i{border-radius:7px;display:grid;place-items:center;font:700 14px/1 system-ui;color:#14163a;overflow:hidden}
+#stripTxt{margin:8px 0 0;font-size:14px;color:#fff}
+progress{width:100%;height:16px;margin-top:20px;accent-color:var(--link)}
+#msg{margin:14px 0;white-space:pre-line}#msg:empty{display:none}#msg.bad{color:var(--bad);font-weight:600}
+#stop{width:100%}
+video{width:100%;max-height:70vh;background:#000;border-radius:18px;display:block;margin-bottom:14px}
+audio{width:100%;margin-top:12px}a{color:var(--link)}
+[hidden]{display:none!important}
+@keyframes sp{to{transform:rotate(360deg)}}@keyframes sn{50%{transform:rotate(-14deg)}}
+.reel{animation:sp 9s linear infinite;transform-box:fill-box;transform-origin:center}.b1{animation:sn 1.6s ease-in-out infinite;transform-origin:0 0}
+@media(prefers-reduced-motion:reduce){.reel,.b1{animation:none}}
+</style></head><body>
+<header><div class="top"><h1>LG Automatización</h1><p>Tú pones los videos y el guion. La voz y la edición se hacen solas.</p></div>
+<svg id="art" viewBox="0 0 400 300" role="img" aria-label="Dibujo de un celular editando un video, con micrófono, tijeras, cinta de película y claqueta">
+<defs><linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff7a59"/><stop offset="1" stop-color="#ffcf1f"/></linearGradient><clipPath id="sc"><rect x="151" y="32" width="98" height="196" rx="10"/></clipPath></defs>
+<circle cx="200" cy="150" r="140" fill="#3f46ec"/><path d="M0 250Q100 212 200 240T400 226V300H0z" fill="#1c1f9c"/>
+<g fill="#fff"><circle cx="34" cy="40" r="3"/><circle cx="120" cy="22" r="2.5"/><circle cx="372" cy="92" r="3"/><circle cx="283" cy="20" r="2.5"/></g><g fill="#ffcf1f"><path d="M112 78l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M284 128l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+<g transform="translate(334 62)"><g class="reel"><circle r="42" fill="#7ee0ff" stroke="#14163a" stroke-width="4"/><circle cx="23.1" cy="0.0" r="9.2" fill="#14163a"/><circle cx="7.1" cy="22.0" r="9.2" fill="#14163a"/><circle cx="-18.7" cy="13.6" r="9.2" fill="#14163a"/><circle cx="-18.7" cy="-13.6" r="9.2" fill="#14163a"/><circle cx="7.1" cy="-22.0" r="9.2" fill="#14163a"/><circle r="5.5" fill="#14163a"/></g></g>
+<g transform="rotate(-10 62 90)"><rect x="20" y="78" width="84" height="54" rx="7" fill="#fff" stroke="#14163a" stroke-width="4"/><path d="M34 96h56M34 108h40" stroke="#aab0d8" stroke-width="5" stroke-linecap="round"/><g transform="rotate(-14 22 76)"><rect x="20" y="58" width="84" height="18" rx="4" fill="#14163a"/><path d="M32 58h14l-9 18H23zM60 58h14l-9 18H51zM88 58h14l-9 18H79z" fill="#fff"/></g></g>
+<rect x="143" y="18" width="114" height="224" rx="20" fill="#14163a"/><rect x="146" y="21" width="108" height="218" rx="17" fill="none" stroke="#5a60c8" stroke-width="2"/>
+<g clip-path="url(#sc)"><rect x="151" y="32" width="98" height="196" fill="url(#gs)"/><circle cx="203" cy="112" r="25" fill="#fff3b0"/><path d="M151 158l32-42 24 32 18-22 24 32v80h-98z" fill="#b03a6b"/><path d="M151 158l32-42 6 8-14 16 4 20-28 30z" fill="#d6557d"/><path d="M151 182q30-20 52-4t46-6v60h-98z" fill="#4a1f63"/><path d="M212 228q-26-24-8-48" stroke="#ffcf1f" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+<rect x="164" y="194" width="35" height="16" rx="5" fill="#ffcf1f"/><rect x="203" y="194" width="34" height="16" rx="5" fill="#fff"/><path d="M170 202h23" stroke="#14163a" stroke-width="4" stroke-linecap="round"/><path d="M209 202h22" stroke="#14163a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="200" cy="98" r="19" fill="#fff"/><path d="M194 88v20l17-10z" fill="#2a2fd0"/><rect x="185" y="24" width="30" height="5" rx="2.5" fill="#5a60c8"/>
+<g transform="rotate(12 318 190)"><path d="M294 170v14a24 24 0 0048 0v-14M318 208v24M302 232h32" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><rect x="302" y="128" width="32" height="66" rx="16" fill="#ff7a59" stroke="#14163a" stroke-width="4"/><path d="M304 148h28M304 160h28M304 172h28" stroke="#14163a" stroke-width="3"/><path d="M309 143q0-9 7-10" stroke="#ffd2c4" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<path d="M352 150q10 12 4 28M366 142q15 19 6 44" stroke="#7ee0ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g transform="rotate(-3 200 260)"><rect x="-10" y="234" width="58" height="62" fill="#14163a"/><rect x="-6" y="247" width="50" height="36" rx="4" fill="#ffcf1f"/><rect x="-5" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="-5" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="9" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="9" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="23" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="23" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="37" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="37" y="286" width="7" height="6" rx="1.5" fill="#fff"/><path d="M12 256v18l15-9z" fill="#14163a"/><rect x="48" y="234" width="58" height="62" fill="#14163a"/><rect x="52" y="247" width="50" height="36" rx="4" fill="#7ee0ff"/><rect x="53" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="53" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="67" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="67" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="81" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="81" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="95" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="95" y="286" width="7" height="6" rx="1.5" fill="#fff"/><path d="M84 256v18l-15-9z" fill="#14163a"/><rect x="106" y="234" width="58" height="62" fill="#14163a"/><rect x="110" y="247" width="50" height="36" rx="4" fill="#ff9d7a"/><rect x="111" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="111" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="125" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="125" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="139" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="139" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="153" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="153" y="286" width="7" height="6" rx="1.5" fill="#fff"/><path d="M128 256v18l15-9z" fill="#14163a"/><rect x="164" y="234" width="58" height="62" fill="#14163a"/><rect x="168" y="247" width="50" height="36" rx="4" fill="#b9f27c"/><rect x="169" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="169" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="183" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="183" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="197" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="197" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="211" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="211" y="286" width="7" height="6" rx="1.5" fill="#fff"/><path d="M200 256v18l-15-9z" fill="#14163a"/><rect x="222" y="234" width="58" height="62" fill="#14163a"/><rect x="226" y="247" width="50" height="36" rx="4" fill="#ffcf1f"/><rect x="227" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="227" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="241" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="241" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="255" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="255" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="269" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="269" y="286" width="7" height="6" rx="1.5" fill="#fff"/><path d="M244 256v18l15-9z" fill="#14163a"/><rect x="280" y="234" width="58" height="62" fill="#14163a"/><rect x="284" y="247" width="50" height="36" rx="4" fill="#7ee0ff"/><rect x="285" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="285" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="299" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="299" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="313" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="313" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="327" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="327" y="286" width="7" height="6" rx="1.5" fill="#fff"/><path d="M316 256v18l-15-9z" fill="#14163a"/><rect x="338" y="234" width="58" height="62" fill="#14163a"/><rect x="342" y="247" width="50" height="36" rx="4" fill="#ff9d7a"/><rect x="343" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="343" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="357" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="357" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="371" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="371" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="385" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="385" y="286" width="7" height="6" rx="1.5" fill="#fff"/><path d="M360 256v18l15-9z" fill="#14163a"/><rect x="396" y="234" width="58" height="62" fill="#14163a"/><rect x="400" y="247" width="50" height="36" rx="4" fill="#b9f27c"/><rect x="401" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="401" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="415" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="415" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="429" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="429" y="286" width="7" height="6" rx="1.5" fill="#fff"/><rect x="443" y="238" width="7" height="6" rx="1.5" fill="#fff"/><rect x="443" y="286" width="7" height="6" rx="1.5" fill="#fff"/><path d="M432 256v18l-15-9z" fill="#14163a"/></g>
+<g transform="translate(82 212) rotate(28)"><g class="b1"><path d="M0 0L64 14 8 9z" fill="#fff" stroke="#14163a" stroke-width="3" stroke-linejoin="round"/><path d="M4 4L-22 -14" stroke="#ff7a59" stroke-width="8" stroke-linecap="round"/><circle cx="-32" cy="-20" r="12" fill="none" stroke="#ff7a59" stroke-width="8"/></g><path d="M0 2L64 -10 8 -7z" fill="#e4e8ff" stroke="#14163a" stroke-width="3" stroke-linejoin="round"/><path d="M4 -1L-22 14" stroke="#ff7a59" stroke-width="8" stroke-linecap="round"/><circle cx="-32" cy="20" r="12" fill="none" stroke="#ff7a59" stroke-width="8"/><circle r="4" fill="#14163a"/></g></svg>
+<div class="plan"><div><div id="strip" aria-hidden="true"></div><p id="stripTxt"></p></div></div></header>
+<main>
+<section id="sV"><div><div class="hd"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#14163a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="40" r="37" fill="#19a5dc" stroke="none"/><rect x="13" y="28" width="38" height="30" rx="7" fill="#fff"/><path d="M51 39l15-8v24l-15-8z" fill="#ffcf1f"/><circle cx="24" cy="22" r="7" fill="#ff7a59"/><circle cx="41" cy="22" r="7" fill="#ff7a59"/><path d="M27 37v12l10-6z" fill="#14163a"/></svg><h2>Tus videos</h2></div>
+<div class="btn pick"><svg viewBox="0 0 132 92" aria-hidden="true" fill="none" stroke="#14163a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="26" width="42" height="56" rx="6" fill="#ff9d7a" transform="rotate(-12 35 54)"/><rect x="76" y="26" width="42" height="56" rx="6" fill="#7ee0ff" transform="rotate(12 97 54)"/><rect x="42" y="12" width="48" height="70" rx="9" fill="#ffcf1f"/><path d="M42 66l16-18 12 12 7-7 13 13v7a9 9 0 01-9 9H51a9 9 0 01-9-9z" fill="#2a2fd0"/><circle cx="96" cy="68" r="17" fill="#25b35c"/><path d="M96 60v16M88 68h16" stroke="#fff" stroke-width="5"/></svg><span>Agregar videos</span><small>Toca aquí y elígelos de tu galería</small><input id="files" type="file" accept="video/*" multiple aria-label="Agregar videos"></div>
+<ul id="clips"></ul><p class="mut" id="clipNote">Agrega uno o varios, en el orden del guion. No se suben a internet: se editan en tu celular.</p></div></section>
+
+<section id="sG"><div><div class="hd"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#14163a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="40" r="37" fill="#ffb800" stroke="none"/><rect x="30" y="12" width="20" height="36" rx="10" fill="#ff7a59"/><path d="M22 36v3a18 18 0 0036 0v-3M40 57v9M30 67h20M31 24h18M31 33h18"/></svg><h2>Guion y voz</h2></div>
+<label for="src">¿De dónde sale la voz?</label>
+<select id="src"><option value="gemini">Google AI Studio (Gemini)</option><option value="file">Subir mi propio audio</option></select>
+<label for="script">Guion</label><textarea id="script" placeholder="Pega aquí lo que va a decir la voz"></textarea><small id="count"></small>
+<div id="gem">
+<div class="two"><div><label for="voice">Voz</label><select id="voice"></select></div>
+<div><label for="style">Tono</label><select id="style"><option value="">Natural</option><option value="motivador, con fuerza y pausas">Motivador</option><option value="calmado y profundo">Calmado</option><option value="de narrador de documental">Documental</option><option value="alegre y con mucha energía">Alegre</option><option value="de suspenso, misterioso">Suspenso</option></select></div></div>
+<label for="gkey">Clave de Google AI Studio</label><input id="gkey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Pega tu clave">
+<label class="chk"><input id="keep" type="checkbox"><span>Recordar la clave en este celular</span></label>
+<small>La clave solo se envía a Google. Se crea en <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>. No la recuerdes en un celular prestado.</small>
+<p><button id="tryVoice" type="button">Escuchar la voz primero</button></p></div>
+<div id="own" hidden><label for="afile">Audio (MP3, WAV, M4A)</label><input id="afile" type="file" accept="audio/*"><p class="mut">Escribe también el guion si quieres subtítulos.</p></div>
+<audio id="aud" controls hidden></audio></div></section>
+
+<section id="sE"><div><div class="hd"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#14163a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="40" r="37" fill="#ff7a59" stroke="none"/><path d="M25 14l24 36M55 14L31 50" stroke="#fff" stroke-width="7"/><circle cx="25" cy="57" r="8" fill="#ffcf1f"/><circle cx="55" cy="57" r="8" fill="#ffcf1f"/><circle cx="40" cy="36" r="2" fill="#14163a"/></svg><h2>Edición</h2></div>
+<label for="speed">Velocidad de los videos: <output id="speedO"></output></label><input id="speed" type="range" min="50" max="300" step="10" value="150">
+<label for="cut">Cada corte dura: <output id="cutO"></output></label><input id="cut" type="range" min="1" max="6" step="0.5" value="2.5">
+<div class="two"><div><label for="rev">Reversa</label><select id="rev"><option value="3">Uno de cada 3</option><option value="2">Uno sí, uno no</option><option value="1">Todos</option><option value="0">Ninguno</option></select></div>
+<div><label for="order">Orden</label><select id="order"><option value="seq">Como los subí</option><option value="mix">Intercalados</option></select></div></div>
+<label class="chk"><input id="subs" type="checkbox" checked><span>Subtítulos palabra por palabra</span></label>
+<label for="res">Calidad</label><select id="res"><option value="1080">1080 × 1920</option><option value="720">720 × 1280, más rápido</option></select></div></section>
+
+<section><div><button id="go" class="main" type="button">Crear video</button>
+<progress id="bar" max="1" value="0" hidden aria-label="Progreso"></progress>
+<p id="msg" role="status"></p><button id="stop" type="button" hidden>Cancelar</button></div></section>
+
+<section id="out" hidden><div><div class="hd"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#14163a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="40" r="37" fill="#25b35c" stroke="none"/><path d="M40 13l8 17 19 2-14 13 4 19-17-10-17 10 4-19-14-13 19-2z" fill="#ffcf1f"/><path d="M33 40l5 6 10-11"/></svg><h2>Tu video está listo</h2></div><video id="vid" controls playsinline></video>
+<div class="two"><a id="dl" class="btn main" download>Descargar</a><button id="share" type="button">Compartir</button></div>
+<p><button id="again" type="button">Hacer otra versión con cortes distintos</button></p><small>La otra versión usa la misma voz, sin volver a gastar tu cuota de Google.</small></div></section>
+</main>
+<script src="../lib/mediabunny.js"></script>
+<script src="../lib/aac.js"></script>
+<script src="app.js"></script>
+</body></html>
