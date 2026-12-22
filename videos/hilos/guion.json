@@ -1,0 +1,31 @@
+{
+  "titulo": "Hilos",
+  "voz": "Alexander 1",
+  "frases": [
+    {"id":"hilos","texto":"Hay hilos que nadie ve.","t":0.5},
+    {"id":"miedo","texto":"El miedo tira de un lado.","t":2.9},
+    {"id":"duda","texto":"La duda, del otro.","t":5.2},
+    {"id":"pereza","texto":"Y la pereza te susurra: mañana.","t":7.2},
+    {"id":"mueves","texto":"Y tú te mueves como ellos quieren.","t":10.6},
+    {"id":"debil","texto":"No porque seas débil,","t":13.2},
+    {"id":"creyendo","texto":"sino porque llevas años creyendo que esa voz es la tuya.","t":14.9},
+    {"id":"cansas","texto":"Hasta que un día te cansas.","t":19.0},
+    {"id":"respiras","texto":"Respiras hondo...","t":21.0},
+    {"id":"cortas","texto":"y cortas el primer hilo.","t":22.8},
+    {"id":"aplaude","texto":"Nadie te aplaude.","t":25.6},
+    {"id":"llueve","texto":"Afuera llueve, y la escalera no parece tener final.","t":27.4},
+    {"id":"subes","texto":"Pero igual subes.","t":31.2},
+    {"id":"escalon","texto":"Un escalón.","t":32.9},
+    {"id":"otro","texto":"Luego otro.","t":34.3},
+    {"id":"corriendo","texto":"Habrá días en que subas corriendo,","t":36.1},
+    {"id":"apenas","texto":"y días en que apenas levantes el pie.","t":38.4},
+    {"id":"cuentan","texto":"Los dos cuentan.","t":40.9},
+    {"id":"disciplina","texto":"Porque la disciplina no es tener ganas.","t":42.8},
+    {"id":"avanzar","texto":"Es avanzar también cuando no las tienes.","t":45.6},
+    {"id":"atras","texto":"Y cuando por fin mires atrás, vas a entender algo:","t":48.7},
+    {"id":"ahi","texto":"el miedo sigue ahí.","t":52.0},
+    {"id":"abajo","texto":"Pero ahora está allá abajo.","t":53.7},
+    {"id":"sigues","texto":"Y tú... sigues subiendo.","t":55.9}
+  ],
+  "fin": 60.0
+}
