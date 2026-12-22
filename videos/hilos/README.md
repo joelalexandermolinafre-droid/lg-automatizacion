@@ -7,5 +7,8 @@
 
 Necesita Node con Playwright, FFmpeg y Python con NumPy. 
 
-- `voz.py`: crea la narración con una voz masculina libre (Kokoro) y ajusta los tiempos de `guion.json`. Ejecútalo antes que los demás.
+- `alinear.py`: `python3 alinear.py voz.mp3 voz.wav` toma una narración ya grabada (ElevenLabs u otra), añade aire entre párrafos y ajusta los tiempos de `guion.json`.
+- `voz.py`: alternativa con una voz masculina libre (Kokoro).
+- `mezclar.sh`: une video, voz y música en el archivo final.
 
+Orden: `alinear.py` (o `voz.py`), `sonido.py`, `render.mjs video`, `mezclar.sh`.
