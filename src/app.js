@@ -28,6 +28,16 @@ function refresh() {
 }
 for (const f of FIELDS) $(f).addEventListener('input', () => { const e = $(f); store.set(f, e.type === 'checkbox' ? +e.checked : e.value); refresh(); });
 
+/* ---------- aviso si se abre donde no se puede editar ---------- */
+let framed = false; try { framed = window.top !== window; } catch { framed = true; }
+const cannot = !window.VideoDecoder || !window.VideoEncoder;
+if (framed || cannot) {
+  $('warn').textContent = framed ? 'Esto es solo una vista previa y puede que no te deje subir videos. Abre el enlace de la web en Chrome.'
+    : !window.isSecureContext ? 'Abierta como archivo, la web no puede editar videos. Ábrela en Chrome con su enlace https.'
+    : 'Este navegador no puede editar videos. Abre este enlace en Chrome actualizado (Android) o Safari reciente (iPhone).';
+  $('warn').hidden = false;
+}
+
 /* ---------- clips ---------- */
 $('files').onchange = async e => {
   const list = [...e.target.files]; e.target.value = ''; const bad = [];
@@ -37,6 +47,7 @@ $('files').onchange = async e => {
       const input = new MB.Input({ source: new MB.BlobSource(file), formats: MB.ALL_FORMATS });
       const track = await input.getPrimaryVideoTrack();
       if (!track) throw Error('no tiene video');
+      if (cannot) throw Error('este navegador no puede editar videos, abre la web en Chrome');
       if (!await track.canDecode()) throw Error('tu navegador no puede leer este formato');
       const first = await track.getFirstTimestamp(), dur = await track.computeDuration() - first;
       if (!(dur > 0.2)) throw Error('dura muy poco');

@@ -48,6 +48,7 @@ button:disabled{opacity:.5}
 progress{width:100%;height:16px;margin-top:20px;accent-color:var(--link)}
 #msg{margin:14px 0;white-space:pre-line}#msg:empty{display:none}#msg.bad{color:var(--bad);font-weight:600}
 #stop{width:100%}
+#warn{margin:0;padding:16px;background:var(--hot);color:#14163a;font-weight:600;text-align:center}
 video{width:100%;max-height:70vh;background:#000;border-radius:18px;display:block;margin-bottom:14px}
 audio{width:100%;margin-top:12px}a{color:var(--link)}
 [hidden]{display:none!important}
@@ -72,6 +73,7 @@ audio{width:100%;margin-top:12px}a{color:var(--link)}
 <g transform="translate(82 212) rotate(28)"><g class="b1"><path d="M0 0L64 14 8 9z" fill="#fff" stroke="#14163a" stroke-width="3" stroke-linejoin="round"/><path d="M4 4L-22 -14" stroke="#ff7a59" stroke-width="8" stroke-linecap="round"/><circle cx="-32" cy="-20" r="12" fill="none" stroke="#ff7a59" stroke-width="8"/></g><path d="M0 2L64 -10 8 -7z" fill="#e4e8ff" stroke="#14163a" stroke-width="3" stroke-linejoin="round"/><path d="M4 -1L-22 14" stroke="#ff7a59" stroke-width="8" stroke-linecap="round"/><circle cx="-32" cy="20" r="12" fill="none" stroke="#ff7a59" stroke-width="8"/><circle r="4" fill="#14163a"/></g></svg>
 <div class="plan"><div><div id="strip" aria-hidden="true"></div><p id="stripTxt"></p></div></div></header>
 <main>
+<p id="warn" role="alert" hidden></p>
 <section id="sV"><div><div class="hd"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="#14163a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="40" r="37" fill="#19a5dc" stroke="none"/><rect x="13" y="28" width="38" height="30" rx="7" fill="#fff"/><path d="M51 39l15-8v24l-15-8z" fill="#ffcf1f"/><circle cx="24" cy="22" r="7" fill="#ff7a59"/><circle cx="41" cy="22" r="7" fill="#ff7a59"/><path d="M27 37v12l10-6z" fill="#14163a"/></svg><h2>Tus videos</h2></div>
 <div class="btn pick"><svg viewBox="0 0 132 92" aria-hidden="true" fill="none" stroke="#14163a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="26" width="42" height="56" rx="6" fill="#ff9d7a" transform="rotate(-12 35 54)"/><rect x="76" y="26" width="42" height="56" rx="6" fill="#7ee0ff" transform="rotate(12 97 54)"/><rect x="42" y="12" width="48" height="70" rx="9" fill="#ffcf1f"/><path d="M42 66l16-18 12 12 7-7 13 13v7a9 9 0 01-9 9H51a9 9 0 01-9-9z" fill="#2a2fd0"/><circle cx="96" cy="68" r="17" fill="#25b35c"/><path d="M96 60v16M88 68h16" stroke="#fff" stroke-width="5"/></svg><span>Agregar videos</span><small>Toca aquí y elígelos de tu galería</small><input id="files" type="file" accept="video/*" multiple aria-label="Agregar videos"></div>
 <ul id="clips"></ul><p class="mut" id="clipNote">Agrega uno o varios, en el orden del guion. No se suben a internet: se editan en tu celular.</p></div></section>
