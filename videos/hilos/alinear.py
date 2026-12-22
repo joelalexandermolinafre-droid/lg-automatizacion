@@ -30,14 +30,14 @@ if '--probar' in sys.argv:
     print('error por frase',[round(x-f['t'],2) for x,f in zip(t,G['frases'])]);sys.exit()
 b=leer(SR);tr=[];ant=0;ac=0;nt=[]
 for x,f,c in zip(t,G['frases'],cl):
-    q=AIRE.get(f['id'],0) if c else 0
+    q=AIRE.get(f['id'],0) if c and '--sin-aire' not in sys.argv else 0
     if q:
         k=int((x-.05)*SR);tr+=[b[ant:k],np.zeros(int(q*SR))];ant=k;ac+=q
-    elif f['id'] in AIRE:print('sin silencio antes de',f['id'])
+    elif f['id'] in AIRE and '--sin-aire' not in sys.argv:print('sin silencio antes de',f['id'])
     nt.append(x+ac)
 b=np.concatenate(tr+[b[ant:]])
 for x,f in zip(nt,G['frases']):f['t']=round(float(x+des),2)
-G['fin']=round(float(voz[-1]*h/16000+ac+des+2.6),1);G['voz']='Alexander 1 (ElevenLabs)'
+G['fin']=round(float(voz[-1]*h/16000+ac+des+2.6),1);G['voz']=os.path.basename(sys.argv[1])
 k=int(des*SR);b=np.r_[np.zeros(k),b] if k>0 else b[-k:];b=np.r_[b,np.zeros(int(G['fin']*SR))][:int(G['fin']*SR)]
 w=wave.open(sys.argv[2],'wb');w.setparams((1,2,SR,0,'NONE',''));w.writeframes((np.clip(b,-1,1)*32767).astype('<i2').tobytes())
 s=json.dumps({k_:v for k_,v in G.items() if k_!='frases'},ensure_ascii=False)[1:-1]

@@ -7,7 +7,7 @@
 
 Necesita Node con Playwright, FFmpeg y Python con NumPy. 
 
-- `alinear.py`: `python3 alinear.py voz.mp3 voz.wav` toma una narración ya grabada (ElevenLabs u otra), añade aire entre párrafos y ajusta los tiempos de `guion.json`.
+- `alinear.py`: `python3 alinear.py voz.mp3 voz.wav` toma una narración ya grabada (ElevenLabs u otra), añade aire entre párrafos (salvo con `--sin-aire`) y ajusta los tiempos de `guion.json`.
 - `voz.py`: alternativa con una voz masculina libre (Kokoro).
 - `mezclar.sh`: une video, voz y música en el archivo final.
 
