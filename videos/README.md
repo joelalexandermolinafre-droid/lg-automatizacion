@@ -9,6 +9,7 @@ Desde esta carpeta:
 2. `python3 un-dia-mas/sonido.py ambiente.wav` crea la música y los efectos.
 3. `node comun/render.mjs un-dia-mas video` crea el video sin sonido (en `un-dia-mas/salida/` o en la carpeta de `SALIDA`).
 4. `comun/mezclar.sh video.mp4 voz.wav ambiente.wav final.mp4` une todo.
+5. `comun/mezclar_cancion.sh video.mp4 voz.wav cancion.mp4 19 77.5 final.mp4` usa una canción (desde el segundo 19) en lugar del ambiente.
 
 En "Un día más" y "No olvides quién eres" la voz (Alexander 1) va entera, sin cortes ni pausas añadidas; empieza en el segundo que indica `inicio_voz`.
 Para "Hilos": `PROYECTO=videos/hilos python3 comun/alinear.py voz.mp3 voz.wav`, o `hilos/voz.py` como voz alternativa.
