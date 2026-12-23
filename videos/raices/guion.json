@@ -1,0 +1,20 @@
+{"titulo": "Lo que nadie ve", "voz": "Alexander 1 (ElevenLabs)", "inicio_voz": 0.4, "fin": 43.0,
+"frases":[
+{"id": "exito", "texto": "Todos van a ver tu éxito,", "t": 0.4, "palabras": [0.4, 0.6, 0.9, 1.02, 1.16, 1.32]},
+{"id": "costo", "texto": "pero nadie vio lo que te costó.", "t": 2.19, "palabras": [2.19, 2.32, 2.72, 3.08, 3.26, 3.38, 3.52]},
+{"id": "dejarlo", "texto": "Nadie vio las veces que quisiste dejarlo todo.", "t": 4.34, "palabras": [4.34, 4.6, 4.78, 4.96, 5.22, 5.44, 6.0, 6.5]},
+{"id": "sonreias", "texto": "Nadie vio cuando sonreías con el corazón roto,", "t": 7.23, "palabras": [7.23, 7.48, 7.68, 7.9, 8.66, 8.9, 9.04, 9.42]},
+{"id": "monedas", "texto": "ni cuando contabas las monedas para llegar a fin de mes.", "t": 10.05, "palabras": [10.05, 10.24, 10.46, 10.98, 11.14, 11.64, 11.86, 12.08, 12.24, 12.42, 12.54]},
+{"id": "raices", "texto": "Las raíces también crecen en la oscuridad,", "t": 13.32, "palabras": [13.32, 13.46, 13.9, 14.42, 14.96, 15.08, 15.18]},
+{"id": "arbol", "texto": "y sin ellas ningún árbol aguanta la tormenta.", "t": 15.9, "palabras": [15.9, 16.1, 16.24, 16.52, 17.14, 17.6, 18.02, 18.14]},
+{"id": "eres", "texto": "Eso eres tú ahora mismo:", "t": 19.13, "palabras": [19.13, 19.34, 19.58, 19.86, 20.1]},
+{"id": "echando", "texto": "estás echando raíces.", "t": 20.91, "palabras": [20.91, 21.3, 21.76]},
+{"id": "parece", "texto": "Parece que no pasa nada, parece que no avanzas,", "t": 22.82, "palabras": [22.82, 22.98, 23.2, 23.32, 23.5, 24.08, 24.28, 24.5, 24.62]},
+{"id": "fuerte", "texto": "pero por debajo te estás haciendo fuerte.", "t": 25.39, "palabras": [25.39, 25.5, 25.7, 26.14, 26.48, 26.86, 27.26]},
+{"id": "frutos", "texto": "No te desesperes si todavía no ves los frutos.", "t": 27.7, "palabras": [27.7, 28.28, 28.42, 29.08, 29.2, 29.56, 29.76, 29.92, 30.06]},
+{"id": "regando", "texto": "Sigue regando,", "t": 30.87, "palabras": [30.87, 31.12]},
+{"id": "creyendo", "texto": "sigue creyendo,", "t": 31.94, "palabras": [31.94, 32.18]},
+{"id": "despacio", "texto": "porque lo que crece despacio crece firme.", "t": 32.8, "palabras": [32.8, 33.28, 33.46, 33.58, 33.94, 34.56, 35.12]},
+{"id": "sigueme", "texto": "Sígueme,", "t": 36.07, "palabras": [36.07]},
+{"id": "momento", "texto": "porque tu momento también va a llegar.", "t": 36.52, "palabras": [36.52, 37.02, 37.22, 37.64, 38.34, 38.66, 38.72]}
+]}

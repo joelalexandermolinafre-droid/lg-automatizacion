@@ -1,0 +1,26 @@
+// Poses, cámara, subtítulos y dibujo final. render.mjs lo carga si el motor del video no trae su propia cámara.
+// El motor define S (tomas) y CLARO (escenas luminosas, con menos viñeta).
+const PW=112,win=(a,b,t,f=.2)=>ss(a,a+f,t)*(1-ss(b-f,b,t));
+const still=(t,x,o={})=>({x,y:0,hx:0,hy:-290,lean:0,tilt:0,fF:{x:28,y:0},fB:{x:-30,y:0},hF:{x:14,y:198},hB:{x:-14,y:198},breath:.4*Math.sin(t*2),...o});
+const mezcla=(a,b,k)=>{const o={...a};for(const q in b){const v=b[q],u=a[q]??(typeof v=='object'?{x:0,y:0}:0);o[q]=typeof v=='number'?lerp(u,v,k):typeof v=='object'?{x:lerp(u.x,v.x,k),y:lerp(u.y,v.y,k),r:lerp(u.r||0,v.r||0,k)}:v}return o};
+const RODILLAS={hx:-70,hy:-128,lean:.95,tilt:.4,fF:{x:50,y:0},fB:{x:-170,y:0,r:.5},hF:{x:70,y:188},hB:{x:20,y:190}},RODILLA={hx:-30,hy:-176,lean:.3,tilt:.3,fF:{x:80,y:0},fB:{x:-130,y:0,r:.5},hF:{x:84,y:120},hB:{x:20,y:180}};
+function heart(x,y,s,a){glow(x,y,200*s,'255,150,50',.8*a);glow(x,y,70*s,'255,240,200',.95*a)}
+function motas(cam,t,col,a,n,vx,vy,r=3){const v=1150/cam.z,h=2200/cam.z;for(let i=0;i<n;i++){const s=.6+.8*rnd(i+3),x=cam.x+(((rnd(i)*2*v+t*vx*s-cam.x*.4)%(2*v))+2*v)%(2*v)-v,y=cam.y+(((rnd(i+30)*h+t*vy*s-cam.y*.4)%h)+h)%h-h/2;g.fillStyle=`rgba(${col},${a*(.4+.6*rnd(i+7))})`;g.beginPath();g.arc(x,y,r*s/Math.max(.7,cam.z*.8),0,TAU);g.fill()}}
+function lagrimas(J,t,a){for(let i=0;i<3;i++){const T=(t*.62+i/3)%1,x=J.head.x+36+8*i%14,y=J.head.y+16;g.fillStyle=`rgba(150,205,255,${a*(1-ss(.8,1,T))})`;const Y=y+T*T*330;g.beginPath();g.moveTo(x,Y-15);g.quadraticCurveTo(x+9,Y,x,Y+7);g.quadraticCurveTo(x-9,Y,x,Y-15);g.fill()}}
+// cada toma: [inicio, escena, [x,y,zoom,giro] inicial, [..] final, seguir x(t)?, pendiente?]. SACUDE(t) opcional: temblor
+function shotCam(i,t){const s=S[i],t1=i+1<S.length?S[i+1][0]:FIN,k=clamp((t-s[0])/(t1-s[0])),e=i==S.length-1?ss(0,1,k):1-Math.pow(1-k,1.7),v=s[2].map((a,j)=>lerp(a,s[3][j],e)),c={x:v[0],y:v[1],z:v[2],r:v[3],sc:s[1]};if(s[4]){const x=s[4](t);c.x+=x;c.y-=(s[5]||0)*x}
+  const q=typeof SACUDE=='function'?SACUDE(t):0;c.x+=(5*noise(t*.7)+q*22*Math.sin(t*90))/c.z;c.y+=(5*noise(t*.6+40)+q*16*Math.cos(t*77))/c.z;c.r+=.003*noise(t*.5+9);return c}
+const WH=.16;
+function camera(t){let i=0;while(i+1<S.length&&t>=S[i+1][0])i++;let c=shotCam(i,t);const near=j=>j>0&&j<S.length&&Math.abs(t-S[j][0])<WH,j=near(i)?i:near(i+1)?i+1:-1;
+  if(j>0){const a=shotCam(j-1,t),b=shotCam(j,t),k=(t-S[j][0]+WH)/(2*WH);if(a.sc==b.sc){const e=io(k);c={x:lerp(a.x,b.x,e),y:lerp(a.y,b.y,e),z:Math.exp(lerp(Math.log(a.z),Math.log(b.z),e)),r:lerp(a.r,b.r,e),sc:a.sc}}else{const o=k<.5?Math.pow(k*2,3):Math.pow((1-k)*2,3);c=k<.5?a:b;if(j%2)c.x+=(k<.5?1:-1)*o*620/c.z;else c.z*=1+o*1.5}}return c}
+/* ---- subtítulos: grupos de pocas palabras, encima de la cabeza ---- */
+const SUB=[];G.frases.forEach((f,q)=>{const w=f.texto.split(' ');let c=null;const sig=q+1<G.frases.length?G.frases[q+1].t:G.fin-1.4;w.forEach((x,i)=>{const n=c?c.w.concat(x).join(' ').length:99;if(!c||n>17||c.w.length>=4){if(c)c.fin=f.palabras[i];c={w:[],t:[],i:f.palabras[i],q:f.id};SUB.push(c)}c.w.push(x);c.t.push(f.palabras[i])});c.fin=Math.min(sig,c.t[c.t.length-1]+1.0)});
+const altura=[];
+function subY(t){let i=0;while(i+1<S.length&&t>=S[i+1][0]-.02)i++;if(altura[i]==null){const a=S[i][0]+.2,b=(i+1<S.length?S[i+1][0]:FIN-1)-.2;let y=1e9,f=null;const o=g;for(const k of[0,.25,.5,.75,1]){const tt=lerp(a,b,k),c=shotCam(i,tt);g=new OffscreenCanvas(W,H).getContext('2d');const h=c.sc(tt,c);labels.length=0;if(h.sy)f=h.sy;else y=Math.min(y,toScreen(h,c).y-66*c.z)}g=o;altura[i]=f??clamp(y-62,300,1150)}return altura[i]}
+function subtitulo(t){const s=SUB.find(s=>t>=s.i-.04&&t<s.fin-.04);if(!s)return;const y=subY(Math.max(s.i+.12,0)),m=main;m.save();let z=76;const L=s.w.map(x=>x.toUpperCase());const F=()=>m.font=`900 ${z}px Inter`;F();let gap=()=>z*.27,tot=()=>L.reduce((a,x)=>a+m.measureText(x).width,0)+gap()*(L.length-1);while(tot()>930){z-=2;F()}const k=.86+.14*back((t-s.i+.04)/.16);m.translate(W/2,y);m.scale(k,k);let x=-tot()/2;m.textBaseline='alphabetic';m.lineJoin='round';L.forEach((w,i)=>{const on=t>=s.t[i]-.03&&(i+1>=s.t.length||t<s.t[i+1]-.03);m.strokeStyle='rgba(8,8,14,.95)';m.lineWidth=17;m.strokeText(w,x,0);m.fillStyle=on?'#ffd23f':'#fff';m.fillText(w,x,0);x+=m.measureText(w).width+gap()});m.restore()}
+function draw(t){const a=camera(t),b=camera(t+1/60);let i=0;while(i+1<S.length&&t>=S[i+1][0])i++;const f4=S[i][4],hs=f4?Math.abs(f4(t+1/60)-f4(t))*a.z:0,v=a.sc!=b.sc?0:Math.hypot(b.x-a.x,b.y-a.y)*a.z+Math.abs(Math.log(b.z/a.z))*700;
+  const n=Math.max(1,Math.min(9,Math.round((v-hs)/10)));for(let q=0;q<n;q++){const tt=t+(n>1?q/n/60*1.25:0),c=camera(tt);g=layer.getContext('2d');g.globalAlpha=1;c.sc(tt,c);screen();drawLabels(c);main.globalAlpha=1/(q+1);main.drawImage(layer,0,0)}
+  main.globalAlpha=CLARO.has(a.sc)?.35:.8;main.drawImage(vig,0,0);main.globalAlpha=1;main.save();const f=Math.floor(t*30);main.imageSmoothingEnabled=false;main.translate(-Math.floor(rnd(f)*200),-Math.floor(rnd(f+5)*200));main.drawImage(grain,0,0,1350,2400);main.restore();subtitulo(t);
+  const k=Math.max(1-ss(0,.25,t),ss(FIN-.9,FIN-.05,t));if(k>0){main.fillStyle=`rgba(0,0,0,${k})`;main.fillRect(0,0,W,H)}}
+window.shoot=(f,q=.94)=>{draw(f/30);return cv.toDataURL('image/jpeg',q).slice(23)};
+window.shoot=(f,q=.94)=>{draw(f/30);return cv.toDataURL('image/jpeg',q).slice(23)};

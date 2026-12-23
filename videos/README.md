@@ -1,7 +1,7 @@
 # Videos animados estilo títere
 
 - `comun/`: lo que comparten todos los videos. `personaje.js` (personaje, luces, etiquetas), `render.mjs`, `sintesis.py` (instrumentos y efectos), `alinear.py`, `mezclar.sh`.
-- `hilos/`, `un-dia-mas/`, `quien-eres/`, `rendirte/`: un video por carpeta, con `guion.json` (frases y segundo en que empieza cada una), `motor.js` (escenas y cámara) y `sonido.py` (música y efectos). La animación y el sonido siguen los tiempos del guion.
+- `hilos/`, `un-dia-mas/`, `quien-eres/`, `rendirte/`, `raices/`: un video por carpeta, con `guion.json` (frases y segundo en que empieza cada una), `motor.js` (escenas y cámara) y `sonido.py` (música y efectos). La animación y el sonido siguen los tiempos del guion.
 
 Desde esta carpeta:
 
@@ -10,6 +10,7 @@ Desde esta carpeta:
 3. `node comun/render.mjs un-dia-mas video` crea el video sin sonido (en `un-dia-mas/salida/` o en la carpeta de `SALIDA`).
 4. `comun/mezclar.sh video.mp4 voz.wav ambiente.wav final.mp4` une todo.
 5. `comun/mezclar_cancion.sh video.mp4 voz.wav cancion.mp4 19 77.5 final.mp4` usa una canción (desde el segundo 19) en lugar del ambiente.
+6. `comun/mezclar_voz.sh video.mp4 voz.wav final.mp4` deja solo la voz. `comun/tiempos.py` pone los tiempos de los subtítulos en el guion y `comun/escena.js` trae la cámara y los subtítulos comunes.
 
 En "Un día más" y "No olvides quién eres" la voz (Alexander 1) va entera, sin cortes ni pausas añadidas; empieza en el segundo que indica `inicio_voz`.
 Para "Hilos": `PROYECTO=videos/hilos python3 comun/alinear.py voz.mp3 voz.wav`, o `hilos/voz.py` como voz alternativa.
