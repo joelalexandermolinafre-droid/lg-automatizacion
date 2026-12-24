@@ -1,0 +1,15 @@
+{"titulo": "Te vieron caer", "voz": "Alexander 1 (ElevenLabs)", "inicio_voz": 0.3, "fin": 23.6,
+"frases":[
+{"id": "empezaste", "texto": "Se rieron cuando empezaste.", "t": 0.3, "palabras": [0.3, 0.58, 0.9, 1.14]},
+{"id": "caiste", "texto": "Se rieron más cuando te caíste.", "t": 2.3, "palabras": [2.3, 2.48, 2.8, 3.1, 3.36, 3.58]},
+{"id": "vieron", "texto": "Pero hay algo que ellos no vieron:", "t": 4.57, "palabras": [4.57, 4.68, 4.84, 5.1, 5.28, 5.56, 5.82]},
+{"id": "noche", "texto": "que esa misma noche,", "t": 6.66, "palabras": [6.66, 6.74, 6.96, 7.22]},
+{"id": "roto", "texto": "con todo roto,", "t": 7.92, "palabras": [7.92, 8.06, 8.4]},
+{"id": "intentarlo", "texto": "volviste a intentarlo.", "t": 9.11, "palabras": [9.11, 9.68, 9.82]},
+{"id": "rian", "texto": "Deja que se rían.", "t": 10.89, "palabras": [10.89, 11.18, 11.32, 11.46]},
+{"id": "sentado", "texto": "El que se ríe está sentado,", "t": 12.26, "palabras": [12.26, 12.34, 12.46, 12.6, 12.92, 13.16]},
+{"id": "caminando", "texto": "y tú estás caminando.", "t": 13.99, "palabras": [13.99, 14.1, 14.36, 14.84]},
+{"id": "dia", "texto": "Un día van a preguntar", "t": 16.04, "palabras": [16.04, 16.14, 16.34, 16.5, 16.6]},
+{"id": "como", "texto": "cómo lo hiciste.", "t": 17.24, "palabras": [17.24, 17.4, 17.58]},
+{"id": "sigueme", "texto": "Sígueme si tú tampoco te quedas en el suelo.", "t": 18.4, "palabras": [18.4, 18.88, 19.14, 19.34, 19.68, 19.96, 20.28, 20.38, 20.48]}
+]}

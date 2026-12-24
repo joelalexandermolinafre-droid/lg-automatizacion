@@ -1,0 +1,14 @@
+{"titulo": "Nadie va a venir", "voz": "Alexander 1 (ElevenLabs)", "inicio_voz": 0.3, "fin": 22.0,
+"frases":[
+{"id": "salvarte", "texto": "Nadie va a venir a salvarte.", "t": 0.3, "palabras": [0.3, 0.8, 0.98, 1.12, 1.28, 1.42]},
+{"id": "manana", "texto": "Ni mañana,", "t": 2.34, "palabras": [2.34, 2.46]},
+{"id": "lunes", "texto": "ni el lunes,", "t": 3.32, "palabras": [3.32, 3.36, 3.5]},
+{"id": "ano", "texto": "ni en año nuevo.", "t": 4.28, "palabras": [4.28, 4.34, 4.46, 4.6]},
+{"id": "noticia", "texto": "Y esa es la mejor noticia de tu vida,", "t": 5.21, "palabras": [5.21, 5.48, 5.72, 5.88, 6.02, 6.42, 6.98, 7.12, 7.24]},
+{"id": "esperar", "texto": "porque significa que no tienes que esperar a nadie.", "t": 7.68, "palabras": [7.68, 7.96, 8.36, 8.7, 8.94, 9.34, 9.5, 9.78, 9.94]},
+{"id": "persona", "texto": "La persona que estabas esperando", "t": 10.69, "palabras": [10.69, 10.76, 11.06, 11.22, 11.54]},
+{"id": "levanta", "texto": "se levanta contigo cada mañana", "t": 11.94, "palabras": [11.94, 12.26, 12.66, 13.1, 13.4]},
+{"id": "espejo", "texto": "y te mira en el espejo.", "t": 13.86, "palabras": [13.86, 14.26, 14.42, 14.68, 14.84, 14.96]},
+{"id": "oportunidad", "texto": "Dale una oportunidad.", "t": 15.9, "palabras": [15.9, 16.1, 16.3]},
+{"id": "sigueme", "texto": "Sígueme, y empieza hoy.", "t": 17.36, "palabras": [17.36, 17.8, 18.26, 18.68]}
+]}
