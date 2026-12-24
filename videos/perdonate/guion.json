@@ -1,0 +1,20 @@
+{"titulo": "Perdónate", "voz": "Alexander 1 (ElevenLabs)", "inicio_voz": 0.4, "fin": 38.8,
+"frases":[
+{"id": "perdones", "texto": "Hoy quiero que perdones a alguien:", "t": 0.4, "palabras": [0.4, 0.58, 0.94, 1.08, 1.5, 1.72]},
+{"id": "ati", "texto": "a ti.", "t": 2.57, "palabras": [2.57, 2.76]},
+{"id": "donde", "texto": "Por las veces que te quedaste donde no te querían.", "t": 3.55, "palabras": [3.55, 3.64, 3.8, 4.06, 4.24, 4.36, 4.72, 4.96, 5.3, 5.44]},
+{"id": "tiempo", "texto": "Por el tiempo que crees que perdiste.", "t": 6.34, "palabras": [6.34, 6.44, 6.6, 6.98, 7.18, 7.46, 7.54]},
+{"id": "decisiones", "texto": "Por las decisiones que tomaste", "t": 8.57, "palabras": [8.57, 8.66, 8.82, 9.36, 9.46]},
+{"id": "sabes", "texto": "cuando no sabías lo que sabes hoy.", "t": 9.9, "palabras": [9.9, 10.14, 10.48, 10.92, 11.12, 11.22, 11.46]},
+{"id": "hiciste", "texto": "Hiciste lo que pudiste con lo que tenías.", "t": 12.32, "palabras": [12.32, 12.66, 12.8, 12.92, 13.4, 13.6, 13.7, 13.8]},
+{"id": "mochila", "texto": "Llevas años cargando una mochila llena de culpas,", "t": 14.7, "palabras": [14.7, 14.92, 15.42, 15.94, 16.12, 16.5, 16.94, 17.08]},
+{"id": "cuesta", "texto": "y te preguntas por qué te cuesta tanto avanzar.", "t": 17.65, "palabras": [17.65, 17.86, 17.96, 18.26, 18.6, 18.84, 18.98, 19.34, 19.74]},
+{"id": "sueltala", "texto": "Suéltala.", "t": 20.73, "palabras": [20.73]},
+{"id": "pasado", "texto": "Tu pasado es una lección,", "t": 21.79, "palabras": [21.79, 21.84, 22.18, 22.4, 22.56]},
+{"id": "condena", "texto": "no una condena.", "t": 23.31, "palabras": [23.31, 23.52, 23.78]},
+{"id": "capitulo", "texto": "No puedes cambiar el primer capítulo,", "t": 24.7, "palabras": [24.7, 24.82, 25.14, 25.42, 25.62, 25.86]},
+{"id": "final", "texto": "pero todavía puedes escribir el final.", "t": 26.67, "palabras": [26.67, 26.78, 27.3, 27.72, 28.16, 28.34]},
+{"id": "mirate", "texto": "Mírate con el mismo cariño con el que miras a quien amas,", "t": 28.56, "palabras": [28.56, 29.4, 29.66, 29.8, 30.14, 30.66, 30.84, 30.96, 31.06, 31.27, 31.49, 31.7]},
+{"id": "empezar", "texto": "y vuelve a empezar.", "t": 32.28, "palabras": [32.28, 32.38, 32.8, 32.88]},
+{"id": "sigueme", "texto": "Sígueme si hoy decides soltar.", "t": 33.76, "palabras": [33.76, 34.24, 34.54, 34.7, 35.02]}
+]}
