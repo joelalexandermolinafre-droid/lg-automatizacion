@@ -1,0 +1,19 @@
+{"titulo": "Mira sus caras", "voz": "Alexander 1 (ElevenLabs)", "inicio_voz": 0.3, "fin": 40.4,
+"frases":[
+{"id": "caras", "texto": "Mira sus caras cuando lo logres.", "t": 0.3, "palabras": [0.3, 0.58, 0.8, 1.2, 1.36, 1.58]},
+{"id": "podias", "texto": "La del que te dijo que no podías.", "t": 2.37, "palabras": [2.37, 2.5, 2.58, 2.72, 2.86, 3.08, 3.26, 3.52]},
+{"id": "rio", "texto": "La del que se rió de tu sueño.", "t": 4.36, "palabras": [4.36, 4.48, 4.6, 4.72, 4.86, 5.16, 5.32, 5.46]},
+{"id": "contestarte", "texto": "La del que dejó de contestarte cuando más lo necesitabas.", "t": 6.21, "palabras": [6.21, 6.32, 6.46, 6.58, 6.92, 7.0, 7.6, 7.82, 8.3, 8.44]},
+{"id": "nada", "texto": "No les digas nada,", "t": 9.53, "palabras": [9.53, 9.66, 9.82, 10.08]},
+{"id": "resultado", "texto": "porque ese día tu resultado va a hablar por ti.", "t": 10.72, "palabras": [10.72, 10.9, 11.22, 11.52, 11.82, 12.4, 12.74, 12.84, 13.12, 13.32]},
+{"id": "todos", "texto": "Pero cuando todos te estén mirando,", "t": 13.93, "palabras": [13.93, 14.04, 14.3, 14.74, 14.92, 15.14]},
+{"id": "busca", "texto": "busca otra cara.", "t": 15.89, "palabras": [15.89, 16.2, 16.52]},
+{"id": "creyo", "texto": "La de quien creyó en ti cuando no tenías nada.", "t": 17.21, "palabras": [17.21, 17.3, 17.42, 17.58, 17.98, 18.16, 18.32, 18.54, 18.86, 19.22]},
+{"id": "abrazo", "texto": "La de quien te dio un abrazo cuando todos te daban la espalda.", "t": 19.96, "palabras": [19.96, 20.04, 20.16, 20.32, 20.46, 20.64, 20.78, 21.16, 21.42, 21.92, 22.12, 22.36, 22.52]},
+{"id": "pena", "texto": "Esa es la cara que vale la pena.", "t": 23.3, "palabras": [23.3, 23.68, 23.98, 24.14, 24.4, 24.56, 24.78, 24.92]},
+{"id": "casa", "texto": "Y cuando llegues a casa, mírate al espejo,", "t": 25.6, "palabras": [25.6, 25.66, 25.84, 26.2, 26.3, 27.04, 27.26, 27.44]},
+{"id": "cansada", "texto": "porque esa cara cansada, que nunca se rindió,", "t": 28.16, "palabras": [28.16, 28.32, 28.66, 28.92, 29.48, 29.76, 30.06, 30.34]},
+{"id": "merece", "texto": "también se lo merece.", "t": 30.8, "palabras": [30.8, 31.4, 31.68, 31.8]},
+{"id": "sigue", "texto": "Así que sigue, que todavía falta lo mejor.", "t": 32.57, "palabras": [32.57, 32.7, 32.88, 33.54, 33.62, 33.98, 34.38, 34.58]},
+{"id": "sigueme", "texto": "Sígueme, y que te vean llegar.", "t": 35.27, "palabras": [35.27, 35.76, 36.16, 36.3, 36.48, 36.8]}
+]}
