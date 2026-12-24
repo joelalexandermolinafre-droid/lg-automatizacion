@@ -1,0 +1,19 @@
+{"titulo": "La llama", "voz": "Alexander 1 (ElevenLabs)", "inicio_voz": 0.3, "fin": 29.0,
+"frases":[
+{"id": "todavia", "texto": "No me sigas todavía.", "t": 0.3, "palabras": [0.3, 0.56, 0.68, 0.96]},
+{"id": "algo", "texto": "Primero respóndeme algo:", "t": 1.92, "palabras": [1.92, 2.32, 2.84]},
+{"id": "veces", "texto": "¿cuántas veces prometiste cambiar,", "t": 3.65, "palabras": [3.65, 3.9, 4.16, 4.72]},
+{"id": "dias", "texto": "y a los tres días ya lo habías olvidado?", "t": 5.02, "palabras": [5.02, 5.52, 5.6, 5.76, 5.98, 6.28, 6.52, 6.68, 6.9]},
+{"id": "talento", "texto": "No te falta talento.", "t": 8.01, "palabras": [8.01, 8.14, 8.28, 8.56]},
+{"id": "recuerde", "texto": "Te falta alguien que te lo recuerde", "t": 9.52, "palabras": [9.52, 9.58, 9.82, 10.14, 10.36, 10.46, 10.56]},
+{"id": "apague", "texto": "cuando se te apague la llama.", "t": 11.04, "palabras": [11.04, 11.2, 11.46, 11.58, 11.9, 12.04]},
+{"id": "fuego", "texto": "Porque la motivación es fuego:", "t": 12.8, "palabras": [12.8, 12.94, 13.1, 13.6, 13.78]},
+{"id": "muere", "texto": "si nadie la cuida, se muere.", "t": 14.62, "palabras": [14.62, 14.74, 14.94, 15.1, 15.78, 15.88]},
+{"id": "encender", "texto": "Yo vengo a encenderla contigo,", "t": 16.7, "palabras": [16.7, 16.82, 17.04, 17.14, 17.64]},
+{"id": "dia", "texto": "un día a la vez.", "t": 18.47, "palabras": [18.47, 18.64, 18.9, 19.06, 19.12]},
+{"id": "ano", "texto": "Y dentro de un año,", "t": 19.8, "palabras": [19.8, 19.86, 20.04, 20.22, 20.32]},
+{"id": "atras", "texto": "cuando mires atrás,", "t": 20.88, "palabras": [20.88, 21.0, 21.32]},
+{"id": "momento", "texto": "vas a recordar este momento.", "t": 22.06, "palabras": [22.06, 22.24, 22.36, 22.9, 23.26]},
+{"id": "ahora", "texto": "Ahora sí:", "t": 24.27, "palabras": [24.27, 24.44]},
+{"id": "sigueme", "texto": "sígueme.", "t": 25.11, "palabras": [25.11]}
+]}
