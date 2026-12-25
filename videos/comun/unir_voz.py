@@ -11,7 +11,9 @@ for f in fs:
     x=lee(f)*10**((ref-lufs(f))/20)
     s=subprocess.run(['ffmpeg','-hide_banner','-i',f,'-af','silencedetect=n=-38dB:d=0.1','-f','null','-'],capture_output=True,text=True).stderr
     S=list(zip([float(v) for v in re.findall(r'silence_start: ([\d.-]+)',s)],[float(v) for v in re.findall(r'silence_end: ([\d.]+)',s)]))
-    y=None;p=0
+    y=None;p=0;fin=len(x)/SR
+    if S and S[0][0]<.05:p=max(0,S[0][1]-.03)
+    if len(S) and S[-1][1]>fin-.06:x=x[:int((S[-1][0]+.06)*SR)];S=S[:-1]
     for a,b in S:
         if b-a>MAX and a>.05 and b<len(x)/SR-.05:
             m=(b-a-MAX)/2;c=(a+b)/2;q=x[int(p*SR):int((c-m)*SR)];y=q if y is None else pega(y,q);p=c+m;print(f,'pausa',round(b-a,2),'->',MAX)

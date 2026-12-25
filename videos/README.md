@@ -1,7 +1,7 @@
 # Videos animados estilo títere
 
 - `comun/`: lo que comparten todos los videos. `personaje.js` (personaje, luces, etiquetas), `render.mjs`, `sintesis.py` (instrumentos y efectos), `alinear.py`, `mezclar.sh`.
-- `hilos/`, `un-dia-mas/`, `quien-eres/`, `rendirte/`, `raices/`, `remontada/`, `perdonate/`, `por-ella/`, `la-llama/`, `te-vieron-caer/`, `nadie-vendra/`, `sus-caras/`, `la-orilla/`, `levantate/`: un video por carpeta, con `guion.json` (frases y segundo en que empieza cada una), `motor.js` (escenas y cámara) y `sonido.py` (música y efectos). La animación y el sonido siguen los tiempos del guion.
+- `hilos/`, `un-dia-mas/`, `quien-eres/`, `rendirte/`, `raices/`, `remontada/`, `perdonate/`, `por-ella/`, `la-llama/`, `te-vieron-caer/`, `nadie-vendra/`, `sus-caras/`, `la-orilla/`, `levantate/`, `mirate/`: un video por carpeta, con `guion.json` (frases y segundo en que empieza cada una), `motor.js` (escenas y cámara) y `sonido.py` (música y efectos). La animación y el sonido siguen los tiempos del guion.
 
 Desde esta carpeta:
 

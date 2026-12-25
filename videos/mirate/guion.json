@@ -1,0 +1,20 @@
+{"titulo": "Mírate", "voz": "audio del usuario en dos partes", "tapar": 1, "inicio_voz": 0.3, "fin": 43.4,
+"frases":[
+{"id": "mirate", "texto": "Mírate, cabrón.", "t": 0.3, "palabras": [0.3, 0.68]},
+{"id": "dias", "texto": "Faltan días para el 2027,", "t": 1.57, "palabras": [1.57, 1.84, 2.04, 2.3, 2.42]},
+{"id": "nada", "texto": "y no has avanzado nada.", "t": 3.3, "palabras": [3.3, 3.56, 3.72, 3.86, 4.44]},
+{"id": "enero", "texto": "¿Te acuerdas de lo que juraste en enero?", "t": 5.54, "palabras": [5.54, 5.6, 6.0, 6.12, 6.2, 6.3, 6.68, 6.88]},
+{"id": "si", "texto": "Este año sí, dijiste.", "t": 7.75, "palabras": [7.75, 8.0, 8.32, 8.68]},
+{"id": "cambio", "texto": "Este año cambio.", "t": 9.71, "palabras": [9.71, 9.96, 10.3]},
+{"id": "que", "texto": "¿Y qué cambiaste?", "t": 11.44, "palabras": [11.44, 11.56, 11.7]},
+{"id": "foto", "texto": "La foto de perfil, carajo.", "t": 12.98, "palabras": [12.98, 13.1, 13.38, 13.54, 14.08]},
+{"id": "meses", "texto": "Se te fueron doce meses viendo cómo otros sí lo hacían.", "t": 15.21, "palabras": [15.21, 15.32, 15.42, 15.75, 16.08, 16.54, 16.86, 17.26, 17.66, 17.98, 18.12]},
+{"id": "duele", "texto": "¿Te duele? Qué bueno, úsalo.", "t": 19.27, "palabras": [19.27, 19.36, 20.16, 20.26, 20.94]},
+{"id": "salvar", "texto": "Porque el 2027 no te va a salvar, pendejo.", "t": 21.36, "palabras": [21.36, 22.1, 22.28, 23.04, 23.36, 23.5, 23.68, 23.78, 24.0]},
+{"id": "ano", "texto": "El año cambia solo, tú no.", "t": 25.18, "palabras": [25.18, 25.32, 25.5, 25.92, 26.5, 26.64]},
+{"id": "papel", "texto": "Así que agarra un papel y escribe una meta.", "t": 27.49, "palabras": [27.49, 27.64, 27.8, 28.1, 28.22, 28.46, 28.7, 29.02, 29.28]},
+{"id": "sola", "texto": "Una sola, pero cúmplela aunque te cueste sangre.", "t": 29.64, "palabras": [29.64, 30.44, 30.88, 31.48, 32.18, 32.36, 32.58, 33.02]},
+{"id": "diciembre", "texto": "Que en diciembre te mires al espejo y digas:", "t": 33.46, "palabras": [33.46, 34.14, 34.3, 34.7, 34.86, 35.16, 35.28, 35.74, 35.82]},
+{"id": "porfin", "texto": "por fin, cabrón, por fin.", "t": 36.61, "palabras": [36.61, 36.76, 37.12, 37.9, 38.3]},
+{"id": "sigueme", "texto": "Sígueme para que tu vida cambie.", "t": 38.8, "palabras": [38.8, 39.9, 40.12, 40.26, 40.4, 40.7]}
+]}
