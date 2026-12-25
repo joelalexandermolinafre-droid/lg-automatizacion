@@ -1,1 +1,24 @@
-{"titulo": "Levántate", "voz": "Jhoel2 (ElevenLabs)", "tapar": 1, "inicio_voz": 0.3, "fin": 42, "frases": [{"id": "carajo", "texto": "Levántate, carajo."}, {"id": "lastima", "texto": "¿Hasta cuándo vas a seguir dando lástima?"}, {"id": "manana", "texto": "Llevas años diciendo \"mañana empiezo\","}, {"id": "nunca", "texto": "y mañana nunca llega, pendejo."}, {"id": "frenando", "texto": "Nadie te está frenando."}, {"id": "tu", "texto": "Te frenas tú,"}, {"id": "flojera", "texto": "con esa maldita flojera que ya te robó demasiado."}, {"id": "tiempo", "texto": "Te robó tiempo,"}, {"id": "dinero", "texto": "te robó dinero,"}, {"id": "ganas", "texto": "te robó las ganas."}, {"id": "haces", "texto": "¿Y tú qué haces?"}, {"id": "alarma", "texto": "Le das cinco minutos más a la alarma."}, {"id": "escucha", "texto": "Escúchame bien:"}, {"id": "mediocre", "texto": "tú no naciste para ser un mediocre."}, {"id": "familia", "texto": "Naciste para que un día tu familia te mire"}, {"id": "diga", "texto": "y diga: \"ese cabrón lo logró\"."}, {"id": "cara", "texto": "Así que lávate la cara,"}, {"id": "dientes", "texto": "aprieta los dientes"}, {"id": "hacer", "texto": "y haz lo que tienes que hacer."}, {"id": "sueno", "texto": "Con sueño, con miedo, pero hazlo."}, {"id": "sigueme", "texto": "Sígueme para que tu vida cambie."}]}
+{"titulo": "Levántate", "voz": "audio del usuario en dos partes", "tapar": 1, "inicio_voz": 0.3, "fin": 43.0,
+"frases":[
+{"id": "carajo", "texto": "Levántate, carajo.", "t": 0.3, "palabras": [0.3, 1.02]},
+{"id": "lastima", "texto": "¿Hasta cuándo vas a seguir dando lástima?", "t": 1.96, "palabras": [1.96, 2.14, 2.56, 2.74, 2.84, 3.06, 3.28]},
+{"id": "manana", "texto": "Llevas años diciendo \"mañana empiezo\",", "t": 4.36, "palabras": [4.36, 4.64, 5.0, 5.86, 6.18]},
+{"id": "nunca", "texto": "y mañana nunca llega, pendejo.", "t": 6.88, "palabras": [6.88, 7.32, 7.66, 7.98, 8.5]},
+{"id": "frenando", "texto": "Nadie te está frenando.", "t": 9.43, "palabras": [9.43, 9.76, 9.9, 10.1]},
+{"id": "tu", "texto": "Te frenas tú,", "t": 11.12, "palabras": [11.12, 11.2, 11.6]},
+{"id": "flojera", "texto": "con esa maldita flojera que ya te robó demasiado.", "t": 11.86, "palabras": [11.86, 12.34, 12.54, 12.96, 13.42, 13.6, 13.76, 13.88, 14.16]},
+{"id": "tiempo", "texto": "Te robó tiempo,", "t": 15.23, "palabras": [15.23, 15.32, 15.6]},
+{"id": "dinero", "texto": "te robó dinero,", "t": 16.43, "palabras": [16.43, 16.5, 16.8]},
+{"id": "ganas", "texto": "te robó las ganas.", "t": 17.6, "palabras": [17.6, 17.66, 17.92, 18.1]},
+{"id": "haces", "texto": "¿Y tú qué haces?", "t": 18.97, "palabras": [18.97, 19.08, 19.2, 19.34]},
+{"id": "alarma", "texto": "Le das cinco minutos más a la alarma.", "t": 20.18, "palabras": [20.18, 20.28, 20.44, 20.72, 21.1, 21.26, 21.42, 21.58]},
+{"id": "escucha", "texto": "Escúchame bien:", "t": 22.52, "palabras": [22.52, 23.08]},
+{"id": "mediocre", "texto": "tú no naciste para ser un mediocre.", "t": 23.95, "palabras": [23.95, 24.06, 24.18, 24.62, 24.88, 25.1, 25.24]},
+{"id": "familia", "texto": "Naciste para que un día tu familia te mire", "t": 26.23, "palabras": [26.23, 26.86, 27.12, 27.3, 27.48, 27.66, 27.84, 28.2, 28.48]},
+{"id": "diga", "texto": "y diga: \"ese cabrón lo logró\".", "t": 28.74, "palabras": [28.74, 28.9, 29.24, 29.88, 30.34, 30.46]},
+{"id": "cara", "texto": "Así que lávate la cara,", "t": 31.28, "palabras": [31.28, 31.66, 31.84, 32.18, 32.36]},
+{"id": "dientes", "texto": "aprieta los dientes", "t": 33.08, "palabras": [33.08, 33.5, 33.66]},
+{"id": "hacer", "texto": "y haz lo que tienes que hacer.", "t": 34.39, "palabras": [34.39, 34.48, 34.66, 34.78, 34.88, 35.12, 35.3]},
+{"id": "sueno", "texto": "Con sueño, con miedo, pero hazlo.", "t": 35.78, "palabras": [35.78, 35.9, 36.78, 36.86, 37.6, 37.74]},
+{"id": "sigueme", "texto": "Sígueme para que tu vida cambie.", "t": 38.65, "palabras": [38.65, 39.08, 39.26, 39.42, 39.56, 39.78]}
+]}
