@@ -1,0 +1,18 @@
+{"titulo": "Deja de esperar el lunes", "voz": "audio del usuario", "tapar": 1, "inicio_voz": 0.3, "fin": 35.5,
+"frases":[
+{"id": "lunes", "texto": "El lunes empiezo.", "t": 0.3, "palabras": [0.3, 0.54, 0.8]},
+{"id": "mes", "texto": "El otro mes empiezo.", "t": 1.87, "palabras": [1.87, 2.06, 2.28, 2.54]},
+{"id": "ano", "texto": "El otro año empiezo.", "t": 3.58, "palabras": [3.58, 3.76, 4.02, 4.36]},
+{"id": "cuantos", "texto": "¿Cuántos años llevas diciendo lo mismo, cabrón?", "t": 5.36, "palabras": [5.36, 5.62, 5.84, 6.18, 6.46, 6.74, 7.38]},
+{"id": "vida", "texto": "El lunes no te va a cambiar la vida.", "t": 8.17, "palabras": [8.17, 8.34, 8.66, 8.98, 9.12, 9.3, 9.42, 9.66, 9.94]},
+{"id": "tu", "texto": "Te la cambias tú, hoy,", "t": 10.75, "palabras": [10.75, 10.82, 10.96, 11.46, 12.14]},
+{"id": "cansado", "texto": "cansado, con miedo y sin ganas.", "t": 12.98, "palabras": [12.98, 14.02, 14.14, 14.58, 14.88, 15.06]},
+{"id": "listo", "texto": "No necesitas estar listo,", "t": 16.08, "palabras": [16.08, 16.24, 16.76, 17.06]},
+{"id": "empezar", "texto": "necesitas empezar.", "t": 17.78, "palabras": [17.78, 18.4]},
+{"id": "una", "texto": "Haz una sola cosa hoy, una,", "t": 19.48, "palabras": [19.48, 19.64, 19.82, 20.1, 20.46, 21.22]},
+{"id": "peque", "texto": "aunque sea pequeña.", "t": 22.04, "palabras": [22.04, 22.24, 22.58]},
+{"id": "porque", "texto": "Porque dentro de un año vas a desear haber empezado este día.", "t": 23.63, "palabras": [23.63, 23.8, 24.16, 24.4, 24.58, 24.84, 25.06, 25.22, 25.56, 25.8, 26.46, 26.7]},
+{"id": "arriba", "texto": "Así que levántate, carajo,", "t": 27.04, "palabras": [27.04, 27.68, 27.86, 28.54]},
+{"id": "ya", "texto": "y empieza ya.", "t": 29.12, "palabras": [29.12, 29.56, 30.08]},
+{"id": "sigueme", "texto": "Sígueme para que tu vida cambie.", "t": 30.96, "palabras": [30.96, 31.48, 31.72, 31.88, 32.02, 32.3]}
+]}
