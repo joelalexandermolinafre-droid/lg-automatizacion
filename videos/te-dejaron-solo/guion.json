@@ -1,0 +1,18 @@
+{"titulo": "Te dejaron solo", "voz": "audio del usuario", "inicio_voz": 0.3, "fin": 29.8,
+"frases":[
+{"id": "tenias", "texto": "Cuando tenías, todos te llamaban.", "t": 0.3, "palabras": [0.3, 0.52, 1.34, 1.52, 1.72]},
+{"id": "caiste", "texto": "Cuando caíste, nadie contestó.", "t": 2.52, "palabras": [2.52, 2.7, 3.6, 3.86]},
+{"id": "duele", "texto": "Duele, ¿verdad?", "t": 4.83, "palabras": [4.83, 5.4]},
+{"id": "escucha", "texto": "Pero escúchame bien:", "t": 6.08, "palabras": [6.08, 6.2, 6.7]},
+{"id": "amigos", "texto": "no perdiste amigos,", "t": 7.33, "palabras": [7.33, 7.48, 8.04]},
+{"id": "nunca", "texto": "descubriste quiénes nunca lo fueron.", "t": 8.66, "palabras": [8.66, 9.24, 9.7, 9.96, 10.18]},
+{"id": "soledad", "texto": "Esa soledad no es un castigo,", "t": 10.88, "palabras": [10.88, 11.12, 11.56, 11.74, 11.9, 12.0]},
+{"id": "entrena", "texto": "es tu entrenamiento.", "t": 12.82, "palabras": [12.82, 13.0, 13.06]},
+{"id": "lagri", "texto": "Ahí aprendiste a secarte las lágrimas solo", "t": 14.18, "palabras": [14.18, 14.36, 14.98, 15.1, 15.48, 15.66, 16.08]},
+{"id": "mano", "texto": "y a levantarte sin la mano de nadie.", "t": 16.73, "palabras": [16.73, 16.82, 16.88, 17.48, 17.66, 17.8, 18.06, 18.2]},
+{"id": "aprende", "texto": "Y el que aprende a levantarse solo", "t": 19.0, "palabras": [19.0, 19.1, 19.2, 19.28, 19.7, 19.74, 20.3]},
+{"id": "miedo", "texto": "ya no le tiene miedo a nada.", "t": 20.95, "palabras": [20.95, 21.1, 21.24, 21.36, 21.58, 21.94, 22.06]},
+{"id": "vayan", "texto": "Que se vayan todos,", "t": 22.74, "palabras": [22.74, 22.8, 22.94, 23.24]},
+{"id": "tu", "texto": "pero tú no te abandones.", "t": 24.03, "palabras": [24.03, 24.16, 24.4, 24.54, 24.66]},
+{"id": "sigueme", "texto": "Sígueme para que tu vida cambie.", "t": 25.59, "palabras": [25.59, 26.0, 26.2, 26.34, 26.48, 26.72]}
+]}
