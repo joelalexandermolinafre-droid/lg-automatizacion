@@ -1,0 +1,19 @@
+{"titulo": "Las manos de tu mamá", "voz": "audio del usuario", "inicio_voz": 0.3, "fin": 34.8,
+"frases":[
+{"id": "manos", "texto": "Mira bien las manos de tu mamá.", "t": 0.3, "palabras": [0.3, 0.56, 0.86, 1.12, 1.46, 1.76, 1.94]},
+{"id": "mismas", "texto": "Ya no son las mismas.", "t": 2.59, "palabras": [2.59, 3.02, 3.16, 3.42, 3.6]},
+{"id": "pierdes", "texto": "Mientras tú pierdes el tiempo,", "t": 4.66, "palabras": [4.66, 5.0, 5.24, 5.66, 5.88]},
+{"id": "vieja", "texto": "ella se está haciendo vieja.", "t": 6.75, "palabras": [6.75, 6.96, 7.18, 7.5, 7.96]},
+{"id": "cansada", "texto": "Nunca te dijo que estaba cansada.", "t": 8.99, "palabras": [8.99, 9.4, 9.54, 9.82, 10.04, 10.42]},
+{"id": "faltaba", "texto": "Nunca te dijo que le faltaba.", "t": 11.64, "palabras": [11.64, 12.04, 12.2, 12.52, 12.74, 12.88]},
+{"id": "solo", "texto": "Solo te dijo:", "t": 14.1, "palabras": [14.1, 14.32, 14.5]},
+{"id": "come", "texto": "come tú, mijo,", "t": 15.29, "palabras": [15.29, 15.48, 15.98]},
+{"id": "comi", "texto": "yo ya comí.", "t": 16.77, "palabras": [16.77, 17.02, 17.28]},
+{"id": "mentira", "texto": "Y tú sabías que era mentira.", "t": 18.15, "palabras": [18.15, 18.26, 18.4, 18.88, 19.14, 19.38]},
+{"id": "rindas", "texto": "Así que no te rindas.", "t": 20.53, "palabras": [20.53, 20.76, 21.06, 21.34, 21.56]},
+{"id": "apurate", "texto": "Apúrate a lograrlo,", "t": 22.64, "palabras": [22.64, 23.08, 23.28]},
+{"id": "dia", "texto": "para que un día puedas decirle:", "t": 23.82, "palabras": [23.82, 24.44, 24.6, 24.76, 24.98, 25.56]},
+{"id": "descansa", "texto": "descansa, mamá,", "t": 26.6, "palabras": [26.6, 27.6]},
+{"id": "toca", "texto": "ahora me toca a mí.", "t": 28.25, "palabras": [28.25, 28.54, 28.82, 29.16, 29.31]},
+{"id": "sigueme", "texto": "Sígueme para que tu vida cambie.", "t": 29.46, "palabras": [29.46, 30.62, 30.92, 31.08, 31.24, 31.54]}
+]}
