@@ -1,0 +1,20 @@
+{"titulo": "Tu 2027", "voz": "audio del usuario", "inicio_voz": 0.3, "fin": 34.0,
+"frases":[
+{"id": "quiero", "texto": "Quiero que este 2027 te propongas algo:", "t": 0.3, "palabras": [0.3, 0.46, 0.64, 0.84, 1.74, 1.98, 2.46]},
+{"id": "version", "texto": "convertirte en la mejor versión de ti mismo.", "t": 3.22, "palabras": [3.22, 3.86, 3.96, 4.06, 4.44, 4.88, 5.06, 5.2]},
+{"id": "excusas", "texto": "Deja de poner excusas,", "t": 5.98, "palabras": [5.98, 6.16, 6.28, 6.48]},
+{"id": "miedo", "texto": "de tener miedo al fracaso", "t": 7.28, "palabras": [7.28, 7.38, 7.56, 7.84, 7.98]},
+{"id": "perfecto", "texto": "y de esperar el momento perfecto.", "t": 8.5, "palabras": [8.5, 8.72, 8.8, 9.12, 9.28, 9.6]},
+{"id": "silencio", "texto": "Empieza a trabajar en silencio,", "t": 10.63, "palabras": [10.63, 10.96, 11.12, 11.4, 11.6]},
+{"id": "disci", "texto": "sé disciplinado", "t": 12.12, "palabras": [12.12, 12.64]},
+{"id": "lucha", "texto": "y lucha por tus sueños,", "t": 13.38, "palabras": [13.38, 13.6, 13.92, 14.14, 14.28]},
+{"id": "nadie", "texto": "incluso cuando nadie crea en ti.", "t": 15.16, "palabras": [15.16, 15.46, 15.76, 16.24, 16.64, 16.8]},
+{"id": "recuerda", "texto": "Recuerda que un nuevo año no cambiará tu vida", "t": 17.33, "palabras": [17.33, 17.68, 17.82, 17.96, 18.14, 18.52, 18.74, 19.12, 19.3]},
+{"id": "mismo", "texto": "si tú sigues haciendo lo mismo.", "t": 19.58, "palabras": [19.58, 19.82, 20.02, 20.42, 20.72, 20.94]},
+{"id": "haz", "texto": "Haz que este 2027 sea el año", "t": 21.73, "palabras": [21.73, 21.94, 22.08, 22.26, 23.22, 23.56, 23.76]},
+{"id": "promete", "texto": "en que dejes de prometer", "t": 23.98, "palabras": [23.98, 24.14, 24.24, 24.6, 24.7]},
+{"id": "cumplir", "texto": "y comiences a cumplir.", "t": 25.1, "palabras": [25.1, 25.6, 26.14, 26.3]},
+{"id": "confia", "texto": "Confía en ti,", "t": 27.15, "palabras": [27.15, 27.56, 27.76]},
+{"id": "ahora", "texto": "tu momento es ahora.", "t": 28.33, "palabras": [28.33, 28.4, 28.8, 29.08]},
+{"id": "sigueme", "texto": "¡Sígueme para que tu vida cambie!", "t": 29.88, "palabras": [29.88, 30.34, 30.56, 30.7, 30.84, 31.08]}
+]}
