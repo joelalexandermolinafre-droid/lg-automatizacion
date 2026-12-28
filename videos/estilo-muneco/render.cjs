@@ -1,6 +1,6 @@
 // node render.cjs salida.mp4 [voz.mp3]   |   node render.cjs --foto carpeta t1 t2 ...
 const {chromium}=require('playwright'),fs=require('fs'),os=require('os'),path=require('path'),{execFileSync}=require('child_process');
-(async()=>{const [o,...r]=process.argv.slice(2),FPS=30,bs=[],url='file://'+path.join(__dirname,'index.html');
+(async()=>{const [o,...r]=process.argv.slice(2),FPS=30,bs=[],url='file://'+path.join(__dirname,process.env.HTML||'index.html');
 const open=async()=>{const b=await chromium.launch();bs.push(b);const p=await b.newPage();p.on('pageerror',e=>{console.error(e);process.exit(1)});await p.goto(url);await p.evaluate(()=>Promise.all([document.fonts.load('800 50px "Open Sans"','AÁ¡')]));return p};
 const shot=async(p,t,f)=>fs.writeFileSync(f,Buffer.from((await p.evaluate(t=>{draw(t);return cv.toDataURL('image/jpeg',.95)},t)).split(',')[1],'base64'));
 if(o=='--foto'){const p=await open();console.log('dur',await p.evaluate(()=>DUR));for(const t of r.slice(1))await shot(p,+t,path.join(r[0],`f${String(t).padStart(5,'0')}.jpg`))}
