@@ -10,7 +10,7 @@ const words=[],phr=GUION.map(p=>{const ls=p.split('/').map(l=>{let it=false;retu
 let T0=.25;words.forEach((w,i)=>{const R=window.TIEMPOS;if(R){[w.t,w.e]=R[i]}else{w.t=T0;w.e=T0+.1+.054*w.r.length;T0=w.e+(/[.]$/.test(w.r)?.5:/[,:]$/.test(w.r)?.24:.02)}});
 phr.forEach((p,i)=>{p.a=p.ws[0].t;p.b=i<phr.length-1?Math.min(phr[i+1].ws[0].t,p.ws.at(-1).e+.9):p.ws.at(-1).e+.35});
 const cue=(q,n=1)=>{for(const w of words)if(norm(w.r)==norm(q)&&--n==0)return w.t;throw Error('cue '+q)};
-window.DUR=words.at(-1).e+4.2;
+window.DUR=words.at(-1).e+2.6;
 // ---------- piezas ----------
 const rnd=(i,k=1)=>{const v=Math.sin(i*127.1*k+k*311.7)*43758.5453;return v-Math.floor(v)};
 const F=(s,w=800)=>g.font=`${w} ${s}px Inter`;

@@ -7,4 +7,4 @@ window.GUION=[
 "En un año,/una sigue *igual.*","La otra es/!irreconocible.",
 "No necesitas/*motivación.*","Necesitas levantarte/temprano,","apagar el celular","y cumplir lo que/*prometiste,*","aunque nadie/te aplauda.",
 "Hoy te van a decir/*loco.*","Mañana te van a decir/que tuviste *suerte.*",
-"Pero tú vas a saber/la *verdad.*","Nadie te salvó.","Te salvaste/!tú.","!Sígueme."];
+"Pero tú vas a saber/la *verdad.*","Nadie te salvó.","Te salvaste/!tú.","!Sígueme.","Para que tu vida/*cambie.*"];
