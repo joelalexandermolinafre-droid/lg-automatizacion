@@ -1,0 +1,22 @@
+{"titulo": "Trabaja en silencio", "voz": "audio del usuario en dos partes", "inicio_voz": 0.3, "fin": 51.0,
+"frases":[
+{"id": "cuentes", "texto": "No le cuentes tus planes a todo el mundo.", "t": 0.3, "palabras": [0.3, 0.46, 0.6, 0.9, 1.12, 1.42, 1.64, 1.8, 2.0]},
+{"id": "aprende", "texto": "Aprende a guardar silencio", "t": 2.86, "palabras": [2.86, 3.34, 3.46, 3.84]},
+{"id": "result", "texto": "y deja que tus resultados hablen por ti.", "t": 4.46, "palabras": [4.46, 4.8, 5.1, 5.28, 5.46, 6.06, 6.74, 6.98]},
+{"id": "todas", "texto": "No todas las personas que te escuchan quieren verte triunfar;", "t": 7.85, "palabras": [7.85, 8.02, 8.38, 8.58, 8.94, 9.12, 9.26, 9.72, 10.18, 10.56]},
+{"id": "algunas", "texto": "algunas solo esperan conocer tus planes", "t": 11.74, "palabras": [11.74, 12.14, 12.34, 12.7, 13.1, 13.34]},
+{"id": "critica", "texto": "para criticarlos o desanimarte.", "t": 13.76, "palabras": [13.76, 14.08, 15.0, 15.42]},
+{"id": "paso", "texto": "No necesitas anunciar cada paso que vas a dar", "t": 16.76, "palabras": [16.76, 16.94, 17.46, 18.0, 18.26, 18.66, 18.84, 19.0, 19.16]},
+{"id": "aprob", "texto": "ni buscar la aprobación de nadie.", "t": 19.44, "palabras": [19.44, 20.06, 20.4, 20.7, 21.28, 21.48]},
+{"id": "trabaja", "texto": "Trabaja en silencio,", "t": 22.45, "palabras": [22.45, 22.86, 23.0]},
+{"id": "mejora", "texto": "mejora cada día,", "t": 24.08, "palabras": [24.08, 24.58, 24.78]},
+{"id": "equi", "texto": "equivócate, aprende", "t": 25.8, "palabras": [25.8, 27.06]},
+{"id": "sigue", "texto": "y sigue adelante.", "t": 27.82, "palabras": [27.82, 28.02, 28.46]},
+{"id": "recuerda", "texto": "Recuerda que mientras algunos hablan de sus sueños,", "t": 29.06, "palabras": [29.06, 30.24, 30.38, 30.66, 31.1, 31.72, 31.84, 31.98]},
+{"id": "otros", "texto": "otros están trabajando para hacerlos realidad.", "t": 32.62, "palabras": [32.62, 33.62, 33.96, 34.36, 34.8, 35.32]},
+{"id": "anuncies", "texto": "No anuncies lo que vas a hacer,", "t": 36.45, "palabras": [36.45, 36.62, 37.2, 37.3, 37.38, 37.54, 37.72]},
+{"id": "demuestra", "texto": "demuestra lo que lograste.", "t": 38.47, "palabras": [38.47, 39.18, 39.32, 39.46]},
+{"id": "sigueme", "texto": "Sígueme y activa las notificaciones", "t": 40.62, "palabras": [40.62, 41.08, 41.18, 41.56, 41.66]},
+{"id": "dosis", "texto": "para recibir una dosis de motivación todos los días.", "t": 42.42, "palabras": [42.42, 42.72, 43.1, 43.38, 43.82, 43.92, 44.6, 45.1, 45.42]},
+{"id": "vamos", "texto": "¡Vamos por nuestra mejor versión!", "t": 46.41, "palabras": [46.41, 46.72, 47.04, 47.4, 47.86]}
+]}
